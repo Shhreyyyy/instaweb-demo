@@ -1,4 +1,4 @@
-# Book Now, Salon Booking
+# Salon Booking
 
 A small PHP 8.3 and MySQL 8.0 salon booking page where visitors can book 30-minute salon slots for the next 7 days.
 
